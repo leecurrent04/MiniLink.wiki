@@ -1,64 +1,5 @@
 ### Function List
 
-## Variables
-
-### ser : `instance`
-
-```python
-ser:serial = None
-```
-
-`Serial()` 인스턴스.<br>
-USB 장치와 시리얼 통신을 관리함.
-
-
-### packet : `dict`
-
-```python
-packet = {
-    'Header' : 0, 'Length' : 0, 'SEQ' : 0, 'MSG ID' : 0, 
-    'data' : numpy.zeros(1024, int), 
-    'CRC' : 0
-}
-```
-
-수신 받은 데이터의 패킷이 저장됨
-
-
-### __cnt : `int` & __MSG_ID : `int`
-
-```python
-__cnt:int = 0
-__MSG_ID:int = None
-```
-
-- `__cnt` : 수신 받은 바이트의 수를 저장함.
-- `__MSG_ID` : 화면에 출력하기 위해 선택한 MSG ID를 저장함.
-
-
-### xmlHandler : `instance`
-
-```python
-xmlHandler = XmlHandler()
-```
-
-`XmlHander()` 인스턴스
-
-### msgs_dict : `dict` & msgs_dict_ori : `dict`
-
-```python
-msgs_dict : dict= {}
-msgs_dict_ori : dict= {}
-# { id : [name, instance, count] }
-```
-
-message 목록이 저장되는 딕셔너리<br>
-`msgs_dict`는 현재 수신되는 msg만 저장하고, `msgs_dict_ori`는 모든 msg를 저장한다.
-
-
-
-
-
 ## Fuctions
 
 ### __init__()
@@ -314,3 +255,62 @@ def __readByte(self, packet:dict):
 ```python
 
 ```
+
+## Variables
+
+### ser : `instance`
+
+```python
+ser:serial = None
+```
+
+`Serial()` 인스턴스.<br>
+USB 장치와 시리얼 통신을 관리함.
+
+
+### packet : `dict`
+
+```python
+packet = {
+    'Header' : 0, 'Length' : 0, 'SEQ' : 0, 'MSG ID' : 0, 
+    'data' : numpy.zeros(1024, int), 
+    'CRC' : 0
+}
+```
+
+수신 받은 데이터의 패킷이 저장됨
+
+
+### __cnt : `int` & __MSG_ID : `int`
+
+```python
+__cnt:int = 0
+__MSG_ID:int = None
+```
+
+- `__cnt` : 수신 받은 바이트의 수를 저장함.
+- `__MSG_ID` : 화면에 출력하기 위해 선택한 MSG ID를 저장함.
+
+
+### xmlHandler : `instance`
+
+```python
+xmlHandler = XmlHandler()
+```
+
+`XmlHander()` 인스턴스
+
+### msgs_dict : `dict` & msgs_dict_ori : `dict`
+
+```python
+msgs_dict : dict= {}
+msgs_dict_ori : dict= {}
+# { id : [name, instance, count] }
+```
+
+message 목록이 저장되는 딕셔너리<br>
+`msgs_dict`는 현재 수신되는 msg만 저장하고, `msgs_dict_ori`는 모든 msg를 저장한다.
+
+
+
+
