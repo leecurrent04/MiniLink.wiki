@@ -1,5 +1,27 @@
 # MiniLink
 
+### Function List
+
+```python
+def __init__(self)
+def connect(self, port, baudrate:int=115200, MSG_ID:int=None)
+def chooseMessage(self, id:int)
+def getIDfromName(self, name:str)
+def getMessageFrequency(self, id:int)
+def getMessageList(self, selectId:bool=False, selectNames:bool=False, selectCounts:bool=False)
+def getMessageName(self)
+def getMessageColumnNames(self)
+def getMessageColumnTypes(self)
+def getPayload(self)
+def read(self, enPrint:bool=False, enLog:bool=False)
+def send(self, data : list)
+def updateMessageList(self)
+def __calculate_crc(self, data, length)
+def __checkCRC(self)
+def __byte2int(self, x)
+def __readByte(self, packet:dict)
+```
+
 ## Variables
 
 ### ser : `instance`
@@ -60,28 +82,6 @@ message 목록이 저장되는 딕셔너리<br>
 
 
 ## Fuctions
-
-### List
-
-```python
-def __init__(self)
-def connect(self, port, baudrate:int=115200, MSG_ID:int=None)
-def chooseMessage(self, id:int)
-def getIDfromName(self, name:str)
-def getMessageFrequency(self, id:int)
-def getMessageList(self, selectId:bool=False, selectNames:bool=False, selectCounts:bool=False)
-def getMessageName(self)
-def getMessageColumnNames(self)
-def getMessageColumnTypes(self)
-def getPayload(self)
-def read(self, enPrint:bool=False, enLog:bool=False)
-def send(self, data : list)
-def updateMessageList(self)
-def __calculate_crc(self, data, length)
-def __checkCRC(self)
-def __byte2int(self, x)
-def __readByte(self, packet:dict)
-```
 
 ### __init__()
 
